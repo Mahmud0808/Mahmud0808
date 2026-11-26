@@ -52,20 +52,20 @@
   <tr />
   <tr>
     <td align="center" width="50%">
+      <a href="https://github.com/Mahmud0808/TeleDrive">
+        <picture>
+          <source srcset="https://github-readme-stats-mahmud0808.vercel.app/api/pin/?username=mahmud0808&repo=TeleDrive&border_color=30363D&theme=dracula&show_icons=true&icon_color=ffb6c1&border_radius=0&bg_color=00000000&hide_border=true" media="(prefers-color-scheme: dark)" />
+          <source srcset="https://github-readme-stats-mahmud0808.vercel.app/api/pin/?username=mahmud0808&repo=TeleDrive&theme=buefy&border_color=D0D7DE&show_icons=true&border_radius=0&bg_color=00000000&hide_border=true" media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
+          <img src="https://github-readme-stats-mahmud0808.vercel.app/api/pin/?username=mahmud0808&repo=TeleDrive&theme=buefy&border_color=D0D7DE&show_icons=true&border_radius=0&bg_color=00000000&hide_border=true" alt="TeleDrive" />
+        </picture>
+      </a>
+    </td>
+    <td align="center" width="50%">
       <a href="https://github.com/Mahmud0808/PixelLauncherEnhanced">
         <picture>
           <source srcset="https://github-readme-stats-mahmud0808.vercel.app/api/pin/?username=mahmud0808&repo=PixelLauncherEnhanced&border_color=30363D&theme=dracula&show_icons=true&icon_color=ffb6c1&border_radius=0&bg_color=00000000&hide_border=true" media="(prefers-color-scheme: dark)" />
           <source srcset="https://github-readme-stats-mahmud0808.vercel.app/api/pin/?username=mahmud0808&repo=PixelLauncherEnhanced&theme=buefy&border_color=D0D7DE&show_icons=true&border_radius=0&bg_color=00000000&hide_border=true" media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
           <img src="https://github-readme-stats-mahmud0808.vercel.app/api/pin/?username=mahmud0808&repo=PixelLauncherEnhanced&theme=buefy&border_color=D0D7DE&show_icons=true&border_radius=0&bg_color=00000000&hide_border=true" alt="PixelLauncherEnhanced" />
-        </picture>
-      </a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/Mahmud0808/ResumeAI">
-        <picture>
-          <source srcset="https://github-readme-stats-mahmud0808.vercel.app/api/pin/?username=mahmud0808&repo=ResumeAI&border_color=30363D&theme=dracula&show_icons=true&icon_color=ffb6c1&border_radius=0&bg_color=00000000&hide_border=true" media="(prefers-color-scheme: dark)" />
-          <source srcset="https://github-readme-stats-mahmud0808.vercel.app/api/pin/?username=mahmud0808&repo=ResumeAI&theme=buefy&border_color=D0D7DE&show_icons=true&border_radius=0&bg_color=00000000&hide_border=true" media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
-          <img src="https://github-readme-stats-mahmud0808.vercel.app/api/pin/?username=mahmud0808&repo=ResumeAI&theme=buefy&border_color=D0D7DE&show_icons=true&border_radius=0&bg_color=00000000&hide_border=true" alt="ResumeAI" />
         </picture>
       </a>
     </td>
